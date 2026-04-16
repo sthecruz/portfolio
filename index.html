@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ansys's Portfolio</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS próprio -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!--Fonte do Google-->
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="main-header">
+        <div class="header-content">
+
+            <!-- Logo -->
+            <img src="img/logo.png" alt="Logomarca da Ansys" class="logo">
+
+        </div>
+    </header>
+
+    <!-- SITE'S TITLE -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <h1 class="main-title">Ansys</h1>
+            <p class="subtitle">portfolio</p>
+        </div>
+
+    </section>
+
+    <!-- NAV -->
+    <nav class="main-nav">
+        <ul class="nav-list">
+
+            <li><a href="#personal">personal work</a></li>
+            <li><a href="#professional">professional work</a></li>
+
+            <!-- Avatar central -->
+            <li class="nav-avatar">
+                <img src="img/fotoRosto.png" alt="profile picture">
+            </li>
+
+            <li><a href="#skills">skills</a></li>
+            <li><a href="#contact">contact</a></li>
+
+        </ul>
+    </nav>
+
+    <!-- MAIN -->
+    <main class="container">
+
+        <!-- ABOUT -->
+        <section id="about" class="about-section text-center">
+
+            <button id="about-toggle" class="about-button">
+                about
+            </button>
+
+            <!-- Caixa que abre -->
+            <div id="about-content" class="about-content">
+                <p>
+                    a Digital Games student that loves art and anything about it &lt3 !
+                </p>
+            </div>
+
+        </section>
+
+        <!-- PERSONAL WORK -->
+        <section id="personal" class="projects-section left">
+
+            <h2>personal work</h2>
+
+            <!-- TAGS DE FILTRO -->
+            <div class="filter-tags">
+                <span class="tag filter" data-filter="all">ALL</span>
+                <span class="tag filter" data-filter="3d">3D ART</span>
+            </div>
+
+            <!-- CARROSSEL -->
+            <div class="carousel-container">
+
+                <button class="carousel-btn prev">←</button>
+
+                <div class="carousel-track">
+
+                    <!-- CARD -->
+                    <a href="https://www.artstation.com/artwork/lGG5XG" target="_blank" class="project-card"
+                        data-category="3d">
+
+                        <img src="img/fogao.jpg" alt="3d model of a stove">
+
+                        <div class="project-info">
+                            <p>3D Stove</p>
+
+                            <div class="tags">
+                                <span class="tag">3D ART</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <a href="https://www.artstation.com/artwork/mAAwn1" target="_blank" class="project-card"
+                        data-category="3d">
+
+                        <img src="img/mesa.jpg" alt="3d model of a Desk">
+
+                        <div class="project-info">
+                            <p>3D Desk</p>
+
+                            <div class="tags">
+                                <span class="tag">3D ART</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                </div>
+
+                <button class="carousel-btn next">→</button>
+
+            </div>
+
+        </section>
+
+        <!-- PROFESSIONAL WORK -->
+        <section id="professional" class="projects-section right">
+
+            <h2>professional work</h2>
+
+            <!-- TAGS DE FILTRO -->
+            <div class="filter-tags">
+                <span class="tag filter" data-filter="all">ALL</span>
+                <span class="tag filter" data-filter="2d">2D ART</span>
+                <span class="tag filter" data-filter="pixel">PIXEL ART</span>
+            </div>
+
+            <div class="carousel-container">
+
+                <button class="carousel-btn prev">←</button>
+
+                <div class="carousel-track">
+                    <!-- CARD -->
+                    <a href="https://rerezin-das-galaxias.itch.io/arraial-de-toninho-e-tinho" target="_blank"
+                        class="project-card" data-category="pixel">
+
+                        <img src="img/arraial.png" alt="tumbnail of the game Arraial do Toninho e Tinho">
+
+                        <div class="project-info">
+                            <p>Arraial do Toninho <br> e Tinho</p>
+
+                            <div class="tags">
+                                <span class="tag">PIXEL ART</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <a href="https://ticco.itch.io/rabbit-chase" target="_blank" class="project-card"
+                        data-category="pixel">
+
+                        <img src="img/rabbitChase.png" alt="tumbnail of the game Rabbit Chase">
+
+                        <div class="project-info">
+                            <p>Rabbit Chase</p>
+
+                            <div class="tags">
+                                <span class="tag">PIXEL ART</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <a href="https://ansys.itch.io/o-mundo-que-cabe-na-mao" target="_blank" class="project-card"
+                        data-category="pixel">
+
+                        <img src="img/mundo.png" alt="tumbnail of the game O Mundo que Cabe na Mão">
+
+                        <div class="project-info">
+                            <p>O Mundo que <br> cabe na mão</p>
+
+                            <div class="tags">
+                                <span class="tag">PIXEL ART</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <a href="https://ticco.itch.io/triangles-truth" target="_blank" class="project-card"
+                        data-category="2d">
+
+                        <img src="img/trianguloBermudas.png" alt="tumbnail of the game Truth of the Triangle">
+
+                        <div class="project-info">
+                            <p>Truth of <br> the Triangle</p>
+
+                            <div class="tags">
+                                <span class="tag">2D ART</span>
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+
+
+                <button class="carousel-btn next">→</button>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="skills-section">
+
+            <h2>skills</h2>
+
+            <div class="skills-line">
+
+                <span class="skill-item">
+                    2D ART
+                    <img src="img/photoshop.png" alt="Photoshop icon" class="skill-icon">
+                </span>
+
+                <span class="divider">—</span>
+
+                <span class="skill-item">
+                    3D ART
+                    <img src="img/blender.png" alt="Blender icon" class="skill-icon">
+                </span>
+
+                <span class="divider">—</span>
+
+                <span class="skill-item">
+                    PIXEL ART
+                    <img src="img/aseprite.png" alt="Aseprite icon" class="skill-icon">
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact-section">
+
+            <h2>contact</h2>
+
+            <p class="contact-text">
+                Text me! &lt3
+            </p>
+
+            <div class="contact-links">
+
+                <a href="mailto:contatoansys@gmail.com?subject= I want to hire you!" class="contact-item">
+                    Send me a e-mail
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer text-center">
+        <p>&copy; 2026 Ansys</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
